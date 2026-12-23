@@ -35,7 +35,7 @@ require (
 	golang.org/x/net v0.58.0 // indirect
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af
-	helm.sh/helm/v3 v3.21.3
+	helm.sh/helm/v3 v3.21.4
 	istio.io/api v1.30.0-alpha.1.0.20260603032543-7eca3b2aa271
 	istio.io/client-go v1.30.0-alpha.1.0.20260603032842-2edf997e399d
 	istio.io/istio v0.0.0-20260605182440-f18fd540c0e8
@@ -77,6 +77,7 @@ require (
 	github.com/AlwxSin/noinlineerr v1.0.5 // indirect
 	github.com/Masterminds/vcs v1.13.3 // indirect
 	github.com/MirrexOne/unqueryvet v1.5.3 // indirect
+	github.com/ProtonMail/go-crypto v1.4.1 // indirect
 	github.com/alecthomas/chroma/v2 v2.23.1 // indirect
 	github.com/alfatraining/structtag v1.0.0 // indirect
 	github.com/andybalholm/cascadia v1.3.3 // indirect
@@ -95,6 +96,7 @@ require (
 	github.com/bmatcuk/doublestar/v4 v4.9.1 // indirect
 	github.com/bombsimon/wsl/v5 v5.6.0 // indirect
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
+	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/dlclark/regexp2 v1.11.5 // indirect
 	github.com/dnephin/pflag v1.0.7 // indirect
 	github.com/go-openapi/swag/cmdutils v0.26.0 // indirect
